@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TrelloCloneAppKotlin</string>
+    <string name="trello_clone">TRELLO CLONE</string>
+    <string name="lets_get_started">Let\'s get started</string>
+    <string name="intro_text_description">Collaborate and Plan Together Across Multiple Devices on Trello Clone\'s Minimalist Interface.</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="image_contentDescription">image</string>
+
+    <string name="sign_up_description_text">Enter your name, email id and password, to register with us.</string>
+    <string name="sign_in_description_text">Enter your email id and password to login to your account.</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+
+</resources>
